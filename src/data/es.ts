@@ -24,7 +24,7 @@ export const es: SiteContent = {
   name: 'Alejandro Dopico',
   tagline: 'Complex problems | Money & AI',
   metaDescription:
-    'Alejandro Dopico. Nacido en Caracas, hecho en Madrid. Cofundador y CEO de Sail, startup respaldada por venture capital donde construimos y distribuimos money agents a escala: +$1M en AUM, $700M en volumen, 300 usuarios. Antes, cofundé Boveda (almacenamiento descentralizado en Filecoin) y trabajé en banca y gestión de activos en Allfunds y Banco Santander.',
+    'Alejandro Dopico trabaja como Forward Deployed Engineer en Crossmint, donde ayuda a empresas a adoptar activos digitales y pagos agénticos.',
   contact: [
     { label: 'aadopii@gmail.com', href: 'mailto:aadopii@gmail.com' },
     { label: 'X', href: 'https://x.com/aadopico', rel: ['me'] },
@@ -37,8 +37,9 @@ export const es: SiteContent = {
     'Mis principales áreas de interés en los últimos años han sido los agentes de IA y las finanzas onchain. Primero, porque creo que estamos viendo nacer la economía agéntica, y segundo, porque creo que esa economía funcionará sobre infraestructura cripto.',
   ],
   work: {
+    currentRoleMd: 'Desde octubre trabajo como Forward Deployed Engineer en [Crossmint](https://www.crossmint.com/). Trabajamos para hacer posible una economía programable. Mi trabajo consiste en ayudar a nuestros clientes a usar nuestras APIs para trabajar con stablecoins y otros activos digitales e integrar pagos agénticos en sus productos.',
     introMd:
-      'Cofundador y CEO de **Sail** (antes Fungi), startup respaldada por fondos de venture capital donde construimos y distribuimos money agents a escala. Entre los productos que construimos se encuentran:',
+      'Cofundé y dirigí **Sail** (antes Fungi) como CEO, startup respaldada por fondos de venture capital donde construimos y distribuimos money agents a escala. Entre los productos que construimos se encuentran:',
     bullets: [
       {
         md: '**Sailor** — harness open source para money agents.',
