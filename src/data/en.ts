@@ -8,7 +8,7 @@ export const en: SiteContent = {
   name: 'Alejandro Dopico',
   tagline: 'Complex problems | Money & AI',
   metaDescription:
-    'Alejandro Dopico is Co-Founder & CEO of Sail, where he built and open-sourced Sailor and Sail Protocol and grew a stablecoin yield agent to $700M in volume. Before Sail he cofounded Boveda, a Filecoin storage provider, and worked in banking and asset management at Allfunds and Santander.',
+    'Alejandro Dopico is a Forward Deployed Engineer at Crossmint, helping companies adopt digital assets and agentic payments.',
   contact: [
     { label: 'aadopii@gmail.com', href: 'mailto:aadopii@gmail.com' },
     { label: 'X', href: 'https://x.com/aadopico', rel: ['me'] },
@@ -21,6 +21,7 @@ export const en: SiteContent = {
     "My main areas of interest over the past few years have been AI agents and onchain finance. First, because I think we're witnessing the birth of the agentic economy, and second, because I think that economy will run on crypto rails.",
   ],
   work: {
+    currentRoleMd: 'Since October, I’ve worked as a Forward Deployed Engineer at [Crossmint](https://www.crossmint.com/). We’re building for a programmable economy. My part is helping customers use our APIs to work with stablecoins and other digital assets and build agentic payments into their products.',
     introMd:
       'I cofounded and ran [Sail](https://sail.money/) (previously Fungi) as CEO, a venture-backed startup that built and operated money agents at scale. At Sail, I personally built and open-sourced:',
     bullets: [

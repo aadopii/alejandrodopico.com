@@ -47,6 +47,7 @@ export interface SiteContent {
   bio: string[];
   work: {
     /** Markdown-lite intro paragraph, e.g. contains a [Sail](url) link. */
+    currentRoleMd?: string;
     introMd: string;
     bullets: WorkBullet[];
     /** Markdown-lite outro paragraph (no links in v2 content). */

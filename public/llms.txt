@@ -1,6 +1,6 @@
 # Alejandro Dopico
 
-> Co-Founder & CEO of Sail. Builds AI agents for onchain finance. Personal site: bio, work, writing, and talks.
+> Forward Deployed Engineer at Crossmint. Helps companies adopt digital assets and agentic payments. Personal site: bio, work, writing, and talks.
 
 I like to build and sell solutions to complex problems. Technology and business are two natural places to do that, though I'm also interested in second-order derivatives in non-scientific areas like philosophy, history, economics, and politics.
 
@@ -36,7 +36,7 @@ Six talks and conversations on money agents and crypto/AI, 2025–2026, at Cambr
 
 # Alejandro Dopico (Español)
 
-> Cofundador y CEO de Sail. Construye agentes de IA para finanzas onchain. Sitio personal: bio, trabajo, artículos y entrevistas.
+> Forward Deployed Engineer en Crossmint. Ayuda a empresas a adoptar activos digitales y pagos agénticos. Sitio personal: bio, trabajo, artículos y entrevistas.
 
 Nacido en Caracas. Hecho en Madrid.
 
@@ -50,7 +50,7 @@ Mis principales áreas de interés en los últimos años han sido los agentes de
 
 ## Trabajo
 
-Cofundador y CEO de Sail (antes Fungi), startup respaldada por fondos de venture capital donde construimos y distribuimos money agents a escala. Entre los productos que construimos: Sailor (harness open source para money agents), Sail Protocol (protocolo onchain open source para cuentas de inversión personalizadas) y el Stablecoin Yield Agent, que mueve stablecoins de forma autónoma entre protocolos DeFi para maximizar el rendimiento: +$1M en AUM, $700M en volumen, 300 usuarios. Antes de Sail, cofundé Boveda, un proveedor de almacenamiento descentralizado en Filecoin. Antes de eso, trabajé en banca y gestión de activos en Allfunds y Banco Santander.
+Cofundé y dirigí Sail (antes Fungi) como CEO, startup respaldada por fondos de venture capital donde construimos y distribuimos money agents a escala. Entre los productos que construimos: Sailor (harness open source para money agents), Sail Protocol (protocolo onchain open source para cuentas de inversión personalizadas) y el Stablecoin Yield Agent, que mueve stablecoins de forma autónoma entre protocolos DeFi para maximizar el rendimiento: +$1M en AUM, $700M en volumen, 300 usuarios. Antes de Sail, cofundé Boveda, un proveedor de almacenamiento descentralizado en Filecoin. Antes de eso, trabajé en banca y gestión de activos en Allfunds y Banco Santander.
 
 Sección completa: https://alejandrodopico.com/es/#work
 

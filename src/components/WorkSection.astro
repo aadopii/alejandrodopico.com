@@ -16,6 +16,7 @@ const hasContent = work.introMd.length > 0;
   <h2>{content.ui.sectionWork}</h2>
   {hasContent ? (
     <>
+      {work.currentRoleMd && <p set:html={renderInline(work.currentRoleMd)} />}
       <p set:html={renderInline(work.introMd)} />
       <ul class="work-bullets">
         {work.bullets.map((b) => (
