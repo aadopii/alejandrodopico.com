@@ -37,7 +37,7 @@ export const es: SiteContent = {
     'Mis principales áreas de interés en los últimos años han sido los agentes de IA y las finanzas onchain. Primero, porque creo que estamos viendo nacer la economía agéntica, y segundo, porque creo que esa economía funcionará sobre infraestructura cripto.',
   ],
   work: {
-    currentRoleMd: 'Desde octubre trabajo como Forward Deployed Engineer en [Crossmint](https://www.crossmint.com/). Trabajamos para hacer posible una economía programable. Mi trabajo consiste en ayudar a nuestros clientes a usar nuestras APIs para trabajar con stablecoins y otros activos digitales e integrar pagos agénticos en sus productos.',
+    currentRoleMd: 'Actualmente trabajo como Forward Deployed Engineer (FDE) en [Crossmint](https://www.crossmint.com/), cuya misión es hacer posible una economía programable. Mi trabajo consiste en ayudar a otras empresas a usar nuestras APIs para adoptar stablecoins, activos digitales y pagos agénticos, construir negocios de éxito y aumentar su productividad.',
     introMd:
       'Cofundé y dirigí **Sail** (antes Fungi) como CEO, startup respaldada por fondos de venture capital donde construimos y distribuimos money agents a escala. Entre los productos que construimos se encuentran:',
     bullets: [
