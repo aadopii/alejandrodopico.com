@@ -34,7 +34,7 @@ export const es: SiteContent = {
   bio: [
     'Nacido en Caracas. Hecho en Madrid.',
     'Me gusta construir y vender soluciones a problemas complejos. La tecnología y los negocios son dos lugares naturales para ello, aunque también me interesan las derivadas de segundo orden en áreas no científicas como la filosofía, la historia, la economía y la política.',
-    'Mis principales áreas de interés en los últimos años han sido los agentes de IA y las finanzas onchain. Primero, porque creo que estamos viendo nacer la economía agéntica, y segundo, porque creo que esa economía funcionará sobre infraestructura cripto.',
+    'Mis principales áreas de interés en los últimos años han sido los agentes de IA y las finanzas onchain. Primero, porque creo que estamos viviendo el nacimiento de la economía agéntica, y segundo, porque creo que esa economía funcionará sobre blockchain infra.',
   ],
   work: {
     currentRoleMd: 'Actualmente trabajo como Forward Deployed Engineer (FDE) en [Crossmint](https://www.crossmint.com/) donde ayudo a empresas a dar el salto a lo que nosotros llamamos la «economía programable». Mi día a día es colaborar directamente con sus equipos para integrar nuestras APIs de stablecoins, activos digitales y pagos agénticos con el fin de crear productos top e incrementar su productividad.',

@@ -31,9 +31,7 @@ también me interesan las derivadas de segundo orden en áreas no
 científicas como la filosofía, la historia, la economía y la política.
 
 Mis principales áreas de interés en los últimos años han sido los
-agentes de IA y las finanzas onchain. Primero, porque creo que estamos
-viendo nacer la economía agéntica, y segundo, porque creo que esa
-economía funcionará sobre infraestructura cripto.
+agentes de IA y las finanzas onchain. Primero, porque creo que estamos viviendo el nacimiento de la economía agéntica, y segundo, porque creo que esa economía funcionará sobre blockchain infra.
 
 ---
 
