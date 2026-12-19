@@ -23,7 +23,7 @@ export const en: SiteContent = {
   work: {
     currentRoleMd: 'I currently work as a Forward Deployed Engineer (FDE) at [Crossmint](https://www.crossmint.com/) helping companies move into what we call "the programmable economy". I work directly with their teams to integrate our APIs for stablecoins, digital assets, and agentic payments so they can build top products and increase their productivity.',
     introMd:
-      'I cofounded and ran [Sail](https://sail.money/) (previously Fungi) as CEO, a venture-backed startup that built and operated money agents at scale. At Sail, I personally built and open-sourced:',
+      'Previously, I cofounded and ran [Sail](https://sail.money/) (previously Fungi) as CEO, a venture-backed startup that built and operated money agents at scale. At Sail, I personally built and open-sourced:',
     bullets: [
       {
         md: '[Sailor](https://github.com/sail-money/Sailor) — open source harness for non-custodial money agents.',
