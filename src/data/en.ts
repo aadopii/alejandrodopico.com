@@ -21,7 +21,7 @@ export const en: SiteContent = {
     "My main areas of interest over the past few years have been AI agents and onchain finance. First, because I think we're witnessing the birth of the agentic economy, and second, because I think that economy will run on crypto rails.",
   ],
   work: {
-    currentRoleMd: 'Since October, I’ve worked as a Forward Deployed Engineer at [Crossmint](https://www.crossmint.com/). We’re building for a programmable economy. My part is helping customers use our APIs to work with stablecoins and other digital assets and build agentic payments into their products.',
+    currentRoleMd: 'I currently work as a Forward Deployed Engineer (FDE) at [Crossmint](https://www.crossmint.com/)\xa0- whose mission is to enable the programmable economy. My part is helping other companies to use our APIs to adopt stablecoins, digital assets, and agentic payments to build successful businesses and increase their productivity.',
     introMd:
       'I cofounded and ran [Sail](https://sail.money/) (previously Fungi) as CEO, a venture-backed startup that built and operated money agents at scale. At Sail, I personally built and open-sourced:',
     bullets: [
